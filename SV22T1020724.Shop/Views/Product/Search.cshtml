@@ -1,0 +1,78 @@
+﻿@model SV22T1020724.Models.Common.PagedResult<SV22T1020724.Models.Catalog.Product>
+@{
+    Layout = null; // Đây là Partial View được load qua AJAX
+}
+
+<div class="mb-3 text-muted">
+    Tìm thấy <strong>@Model.RowCount</strong> sản phẩm phù hợp.
+</div>
+
+@if (Model.RowCount == 0)
+{
+    <div class="alert alert-warning text-center border-dark rounded-0">
+        <i class="bi bi-emoji-frown fs-4 d-block mb-2"></i>
+        Không tìm thấy sản phẩm nào khớp với điều kiện tìm kiếm của bạn.
+    </div>
+}
+else
+{
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4 mb-5">
+        @foreach (var item in Model.DataItems)
+        {
+            <div class="col">
+                <div class="card product-card h-100 border border-dark rounded-0 transition-all shadow-sm">
+                    <a href="/Product/Details/@item.ProductID" class="text-decoration-none text-dark">
+                        <div class="p-2 bg-white text-center">
+                            <img src="~/images/products/@(string.IsNullOrEmpty(item.Photo) ? "nophoto.png" : item.Photo)"
+                                                  class="card-img-top"
+                                                  style="height: 220px; object-fit: contain;"
+                                                  onerror="this.src='/images/products/nophoto.png';"
+                                                  alt="@item.ProductName" />
+                        </div>
+                        <div class="card-body border-top border-dark text-center">
+                            <h5 class="card-title h6 fw-bold text-uppercase text-truncate mb-2" title="@item.ProductName">
+                                @item.ProductName
+                            </h5>
+                            <p class="text-danger fw-bold m-0 fs-5">@item.Price.ToString("N0") ₫</p>
+                        </div>
+                    </a>
+                    <div class="card-footer bg-white border-0 p-3 pt-0">
+                        <a href="/Cart/BuyNow/@item.ProductID" class="btn btn-dark w-100 rounded-0 text-uppercase fw-bold">
+                            <i class="bi bi-cart-plus me-1"></i> Mua ngay
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <div class="d-flex justify-content-center mt-4">
+        <ul class="pagination mb-0">
+            @foreach (var p in Model.GetDisplayPages())
+            {
+                if (p.IsCurrent)
+                {
+                    <li class="page-item active">
+                        <a class="page-link bg-dark border-dark text-white rounded-0">@p.Page</a>
+                    </li>
+                }
+                else if (p.IsEllipsis)
+                {
+                    <li class="page-item disabled">
+                        <a class="page-link text-dark bg-light border-dark rounded-0">...</a>
+                    </li>
+                }
+                else
+                {
+                    <li class="page-item">
+                        <a class="page-link text-dark border-dark rounded-0 transition-all hover-bg-light"
+                                         href="javascript:;"
+                                         onclick="paginationSearch(event, document.getElementById('formSearch'), @p.Page)">
+                            @p.Page
+                        </a>
+                    </li>
+                }
+            }
+        </ul>
+    </div>
+}

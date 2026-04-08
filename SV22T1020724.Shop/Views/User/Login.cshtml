@@ -1,0 +1,94 @@
+﻿@{
+    ViewData["Title"] = "Đăng nhập hệ thống";
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - QUYEN SHOP</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="~/css/site.css" rel="stylesheet" />
+</head>
+<body class="bg-light d-flex align-items-center" style="min-height: 100vh;">
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-5">
+
+                <div class="text-center mb-4">
+                    <a href="/" class="text-decoration-none text-deep-blue">
+                        <h2 class="fw-bold"><i class="bi bi-shop me-2"></i>QUYEN SHOP</h2>
+                    </a>
+                </div>
+
+                <div class="card shadow-lg border-0 rounded-3">
+                    <div class="card-header bg-deep-blue text-white text-center py-3">
+                        <h4 class="mb-0 fw-bold"><i class="bi bi-box-arrow-in-right"></i> Đăng nhập</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <form action="/User/Login" method="post">
+
+                            @if (TempData["SuccessMessage"] != null)
+                            {
+                                <div class="alert alert-success alert-dismissible fade show rounded-3 p-3 mb-4 shadow-sm" role="alert">
+                                    <i class="bi bi-check-circle-fill me-2"></i> @TempData["SuccessMessage"]
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                </div>
+                            }
+
+                            @if (!ViewData.ModelState.IsValid)
+                            {
+                                <div class="alert alert-danger rounded-3 p-3 mb-4 shadow-sm" role="alert">
+                                    <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                                    @Html.ValidationMessage("Error", new { @class = "text-danger fw-bold m-0" })
+                                </div>
+                            }
+
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Email đăng nhập</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light"><i class="bi bi-envelope"></i></span>
+                                    <input type="email" name="username" value="@ViewBag.Username" class="form-control" placeholder="Nhập địa chỉ email..." autofocus>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Mật khẩu</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light"><i class="bi bi-lock"></i></span>
+                                    <input type="password" name="password" class="form-control" placeholder="Nhập mật khẩu...">
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="rememberMe" name="RememberMe">
+                                    <label class="form-check-label small" for="rememberMe">Ghi nhớ đăng nhập</label>
+                                </div>
+
+                                <!-- Link Quên mật khẩu -->
+                                <a href="/User/ForgotPassword" class="text-decoration-none small text-danger">Quên mật khẩu?</a>
+                            </div>
+
+                            <button type="submit" class="btn btn-deep-blue w-100 py-2 fw-bold">
+                                ĐĂNG NHẬP
+                            </button>
+
+                            <div class="text-center small mt-3">
+                                Chưa có tài khoản? <a href="/User/Register" class="text-decoration-none fw-bold text-deep-blue">Đăng ký ngay</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

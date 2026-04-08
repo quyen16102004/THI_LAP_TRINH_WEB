@@ -1,0 +1,26 @@
+﻿- Cài đặt package NewtonSoft.Json cho Admin
+- Tạo thư muc AppCodes trong admin, copy file ApplicationCOntexxt.cs 
+vào thư mục này. Chú ý đổi namespace
+- Copy file Program.cs vào Admin
+- Bổ sung cấu hình ConnectionString kết nối đến csdl LiteCommerceDB cho file appsetting.json
+
+
+
+- Bổ sung class Configuration cho BusinessLayers 
+- Bổ sung cho BusinessLayers các class sau:
+-- DictionaryDataService: Từ điển
+-- PartnerDataService: Đối tác
+-- HRDataService: Nhân sự
+-- CatalogDataService: Vật tư / Hàng hoá
+-- SalesDataService: Bán hàng
+-- SecurityDataService: An ninh
+
+LƯU Ý giao tiếp giữa acction với view:
+- khi trong acction trả dữ liệu về cho view thì ta phải biết kiểu dữ liệu đó là gì
+- khi view nhận dữ liệu do acction truyền ra thì trong view phải khai báo kiểu dử liệu nhận được thông qua lệnh @model PagedResult<Customer>
+phải khai báo đúng kiểu dữ liệu đó
+- Trên view khi acction gửi dữ liệu cho view thì dữ liệu đấy được lưu trong 1 thuọc tính có tên là @Model
+
+
+- trong trường hợp trong view có sử dụng model và đối tượng nhập dữ liệu mà nó gắn với 1 thuộc tính ở trong model
+thay vì sử dụng cách viết này bằng cách viết gọn hơn: asp-for="Thuộc tính" 

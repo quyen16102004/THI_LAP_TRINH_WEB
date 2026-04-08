@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] | QUYEN SHOP</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/SV22T1020724.Shop.styles.css" asp-append-version="true" />
+
+    <style>
+                :root {
+                        --black-primary: #000000;
+                        --black-hover: #1a1a1a;
+                        --gray-light: #f8f9fa;
+                        --border-color: #dee2e6;
+
+        }
+
+                .bg-deep-blue {
+                        background-color: var(--black-primary) !important;
+
+        }
+
+                .text-light-custom {
+                        color: var(--gray-light) !important;
+
+        }
+
+                .btn-deep-blue, .btn-black-custom {
+                        background-color: var(--black-primary);
+                        color: white;
+                        border: 1px solid var(--black-primary);
+                        border-radius: 0;
+                          transition: all 0.2s ease-in-out;
+
+        }
+
+                        .btn-deep-blue:hover, .btn-black-custom:hover {
+                                background-color: transparent;
+                                color: var(--black-primary);
+
+            }
+
+                .carousel-item img {
+                        height: 400px;
+                        object-fit: cover;
+
+        }
+
+                .product-card {
+                        transition: all 0.3s ease;
+                        height: 100%;
+                        border: 1px solid var(--border-color);
+                        border-radius: 0 !important;
+                        background-color: #ffffff;
+
+        }
+
+                    .product-card:hover {
+                            transform: translateY(-5px);
+                            border-color: var(--black-primary);
+                            box-shadow: 4px 4px 0px rgba(0, 0, 0, 1);
+
+        }
+
+                    .product-card img {
+                            height: 200px;
+                            object-fit: contain;
+                            padding: 10px;
+
+        }
+
+                .header-search-input {
+                        border: 1px solid var(--black-primary) !important;
+                        border-radius: 0 !important;
+                        font-size: 0.85rem;
+                        letter-spacing: 1px;
+
+        }
+
+                    .header-search-input:focus {
+                            box-shadow: none !important;
+                            background-color: var(--gray-light);
+
+        }
+
+                .nav-category {
+                        background-color: #ffffff;
+                        border-bottom: 1px solid var(--black-primary);
+
+        }
+
+                    .nav-category .nav-link {
+                            color: var(--black-primary);
+                            font-weight: 700;
+                            text-uppercase: uppercase;
+                            font-size: 0.75rem;
+                            letter-spacing: 1.5px;
+                            padding: 12px 20px;
+                            transition: all 0.2s ease;
+                            position: relative;
+
+        }
+
+                        .nav-category .nav-link:hover {
+                                color: #dc3545;
+
+        }
+
+                        .nav-category .nav-link::after {
+                                content: '';
+                                position: absolute;
+                                width: 0;
+                                height: 2px;
+                                bottom: 8px;
+                                left: 50%;
+                                background-color: var(--black-primary);
+                                transition: all 0.3s ease;
+                                transform: translateX(-50%);
+
+        }
+
+                        .nav-category .nav-link:hover::after {
+                                width: 30px;
+
+        }
+
+
+    </style>
+
+</head>
+<body class="d-flex flex-column min-vh-100 bg-white text-dark">
+
+    @await Html.PartialAsync("_Header")
+
+    <div class="content-wrapper flex-grow-1">
+        @RenderBody()
+    </div>
+
+    @await Html.PartialAsync("_Footer")
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

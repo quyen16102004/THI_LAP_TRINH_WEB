@@ -1,0 +1,119 @@
+﻿@using SV22T1020724.Shop.AppCodes
+@model SV22T1020724.Models.Partner.Customer
+@{
+    ViewData["Title"] = "Hồ sơ cá nhân";
+}
+
+<div class="container py-5 mb-5">
+    <div class="row">
+        <div class="col-md-3 mb-4">
+            <div class="list-group shadow-sm rounded-3 overflow-hidden">
+                <a href="/User/Profile" class="list-group-item list-group-item-action active bg-deep-blue border-deep-blue py-3">
+                    <i class="bi bi-person-lines-fill me-2"></i> Thông tin tài khoản
+                </a>
+                <a href="/User/ChangePassword" class="list-group-item list-group-item-action py-3">
+                    <i class="bi bi-shield-lock me-2"></i> Đổi mật khẩu
+                </a>
+                <a href="/Order/History" class="list-group-item list-group-item-action py-3">
+                    <i class="bi bi-clock-history me-2"></i> Lịch sử đơn hàng
+                </a>
+                <a href="/User/Logout" class="list-group-item list-group-item-action text-danger fw-bold py-3 bg-light">
+                    <i class="bi bi-box-arrow-right me-2"></i> Đăng xuất
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-9">
+
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show rounded-3 shadow-sm" role="alert">
+                    <i class="bi bi-check-circle-fill me-2"></i> @TempData["SuccessMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+            @if (TempData["ErrorMessage"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show rounded-3 shadow-sm" role="alert">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["ErrorMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+
+            <div class="card shadow-sm border-0 rounded-3">
+                <div class="card-header bg-white pt-4 pb-3 border-bottom-0">
+                    <h4 class="fw-bold m-0 text-deep-blue"><i class="bi bi-person-gear me-2"></i> Cập nhật hồ sơ cá nhân</h4>
+                </div>
+                <div class="card-body p-4 p-md-5 pt-md-2">
+                    <form action="/User/UpdateProfile" method="post">
+
+                        <input type="hidden" asp-for="CustomerID" />
+                        <input type="hidden" asp-for="Password" />
+                        <input type="hidden" asp-for="IsLocked" />
+
+                        <div class="mb-4 row align-items-center">
+                            <label class="col-sm-3 col-form-label text-md-end fw-semibold text-muted">Email đăng nhập</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control bg-light text-muted border-dashed" asp-for="Email" readonly>
+                                <div class="form-text text-warning"><i class="bi bi-info-circle me-1"></i> Không thể thay đổi email đã dùng để đăng ký.</div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3 row align-items-center">
+                            <label class="col-sm-3 col-form-label text-md-end fw-semibold">Tên khách hàng <span class="text-danger">*</span></label>
+                            <div class="col-sm-9">
+                                <input type="text" asp-for="CustomerName" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3 row align-items-center">
+                            <label class="col-sm-3 col-form-label text-md-end fw-semibold">Người liên hệ <span class="text-danger">*</span></label>
+                            <div class="col-sm-9">
+                                <input type="text" asp-for="ContactName" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3 row align-items-center">
+                            <label class="col-sm-3 col-form-label text-md-end fw-semibold">Số điện thoại</label>
+                            <div class="col-sm-9">
+                                <input type="text" asp-for="Phone" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="mb-3 row align-items-center">
+                            <label class="col-sm-3 col-form-label text-md-end fw-semibold">Tỉnh/Thành phố</label>
+                            <div class="col-sm-9">
+                                <select class="form-select" asp-for="Province" asp-items="await SelectListHelper.Provinces()">
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-4 row align-items-center">
+                            <label class="col-sm-3 col-form-label text-md-end fw-semibold">Địa chỉ chi tiết</label>
+                            <div class="col-sm-9">
+                                <input type="text" asp-for="Address" class="form-control" placeholder="Số nhà, đường, phường/xã...">
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <div class="row">
+                            <div class="col-sm-9 offset-sm-3">
+                                <button type="submit" class="btn btn-deep-blue px-5 py-2 fw-bold shadow-sm">
+                                    <i class="bi bi-save me-1"></i> LƯU THAY ĐỔI
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+        .border-dashed {
+                border-style: dashed !important;
+
+    }
+</style>

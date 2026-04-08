@@ -1,0 +1,114 @@
+﻿@model IEnumerable<SV22T1020724.Models.Catalog.Product>
+@{
+    ViewBag.Title = "Sản phẩm theo loại: " + ViewBag.CategoryName;
+}
+
+<div class="container py-4">
+    <h2 class="text-center mb-4 fw-bold text-uppercase">Loại hàng: @ViewBag.CategoryName</h2>
+
+    <section class="mb-5">
+        <h5 class="fw-bold text-uppercase mb-3 text-secondary">Danh mục khác</h5>
+        <div class="d-flex flex-wrap gap-2">
+            @{
+                var categoryResult = await SV22T1020724.BusinessLayers.CatalogDataService.ListCategoriesAsync(
+                new SV22T1020724.Models.Common.PaginationSearchInput()
+                {
+                    Page = 1,
+                    PageSize = 20,
+                    SearchValue = ""
+                });
+            }
+
+            @foreach (var item in categoryResult.DataItems)
+            {
+                <a href="@Url.Action("Category", "Product", new { id = item.CategoryID })"
+                   class="btn @(ViewBag.CategoryID == item.CategoryID ? "btn-primary" : "btn-outline-primary") btn-sm rounded-pill px-4">
+                    @item.CategoryName
+                </a>
+            }
+        </div>
+    </section>
+
+    <hr class="my-4">
+
+    <div class="row g-4">
+        @if (Model != null && Model.Any())
+        {
+            foreach (var p in Model)
+            {
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow-sm product-card">
+                        <a href="@Url.Action("Details", "Product", new { id = p.ProductID })">
+                            <img src="~/images/products/@(string.IsNullOrWhiteSpace(p.Photo) ? "nophoto.png" : p.Photo)"
+                                 class="card-img-top p-3"
+                                 style="height:200px; object-fit:contain;">
+                        </a>
+
+                        <div class="card-body text-center d-flex flex-column">
+                            <h6 class="fw-bold text-truncate">@p.ProductName</h6>
+                            <p class="text-danger fw-bold mt-auto">@p.Price.ToString("N0") ₫</p>
+
+                            <a href="@Url.Action("Details", "Product", new { id = p.ProductID })"
+                               class="btn btn-sm btn-outline-dark">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <h5 class="text-muted">Không có sản phẩm nào 😢</h5>
+            </div>
+        }
+    </div>
+
+    <nav class="mt-5 d-flex justify-content-center">
+        <ul class="pagination pagination-sm flex-wrap justify-content-center">
+            @{
+                int rowCount = ViewBag.RowCount ?? 0;
+                int pageSize = ViewBag.PageSize ?? 10;
+                int totalPages = (int)Math.Ceiling((decimal)rowCount / pageSize);
+                int currentPage = ViewBag.Page ?? 1;
+                int delta = 2;
+            }
+
+            @if (totalPages > 1)
+            {
+                @if (currentPage > 1)
+                {
+                    <li class="page-item">
+                        <a class="page-link" href="@Url.Action("Category", new { id = ViewBag.CategoryID, page = 1 })">
+                            <i class="bi bi-chevron-double-left"></i>
+                        </a>
+                    </li>
+                }
+
+                @for (int i = 1; i <= totalPages; i++)
+                {
+                    if (i == 1 || i == totalPages || (i >= currentPage - delta && i <= currentPage + delta))
+                    {
+                        <li class="page-item @(i == currentPage ? "active" : "")">
+                            <a class="page-link" href="@Url.Action("Category", new { id = ViewBag.CategoryID, page = i })">@i</a>
+                        </li>
+                    }
+                    else if (i == currentPage - delta - 1 || i == currentPage + delta + 1)
+                    {
+                        <li class="page-item disabled"><span class="page-link">...</span></li>
+                    }
+                }
+
+                @if (currentPage < totalPages)
+                {
+                    <li class="page-item">
+                        <a class="page-link" href="@Url.Action("Category", new { id = ViewBag.CategoryID, page = currentPage + 1 })">
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </li>
+                }
+            }
+        </ul>
+    </nav>
+</div>

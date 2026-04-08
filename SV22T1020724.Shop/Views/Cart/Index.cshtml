@@ -1,0 +1,178 @@
+﻿@model IEnumerable<SV22T1020724.Models.Sales.OrderDetailViewInfo>
+@{
+    ViewData["Title"] = "QUYEN SHOP - Giỏ hàng";
+    decimal totalAmount = Model?.Sum(x => x.Quantity * x.SalePrice) ?? 0;
+    int totalItems = Model?.Sum(x => x.Quantity) ?? 0;
+}
+<div class="container py-5">
+
+    <div class="d-flex justify-content-between mb-4 border-bottom pb-2">
+        <h4 class="fw-bold text-uppercase m-0">QUYEN SHOP</h4>
+        <span class="fw-bold">@totalItems sản phẩm</span>
+    </div>
+
+    <div class="row">
+
+        <div class="col-lg-8">
+
+            @if (Model == null || !Model.Any())
+            {
+                <div class="text-center border py-5">
+                    <p class="fw-bold">Giỏ hàng trống</p>
+                    <a href="/" class="btn btn-dark">Mua ngay</a>
+                </div>
+            }
+            else
+            {
+                <div class="row fw-bold border-bottom pb-2 mb-3">
+                    <div class="col-6">Sản phẩm</div>
+                    <div class="col-2 text-center">Giá</div>
+                    <div class="col-2 text-center">SL</div>
+                    <div class="col-2 text-end">Tổng</div>
+                </div>
+
+                @foreach (var item in Model)
+                {
+                    <div class="row align-items-center border-bottom py-3 cart-row">
+
+                        <div class="col-6 d-flex align-items-center">
+                            <img src="~/images/products/@(string.IsNullOrWhiteSpace(item.Photo) ? "no-image.png" : item.Photo)"
+                                 style="width:80px;height:80px;object-fit:contain;border:1px solid #000;"
+                                 class="me-2" />
+
+                            <div>
+                                <div class="fw-bold text-truncate" style="max-width:200px;">
+                                    @item.ProductName
+                                </div>
+                                <small>@item.Unit</small>
+                            </div>
+                        </div>
+
+                        <div class="col-2 text-center">
+                            @item.SalePrice.ToString("N0") ₫
+                        </div>
+
+                        <div class="col-2 text-center">
+                            <form action="/Cart/Update" method="post">
+                                <input type="hidden" name="ProductID" value="@item.ProductID">
+
+                                <div class="qty-box">
+                                    <button type="button" onclick="updateCartQty(this,-1)">-</button>
+                                    <input type="text" name="Quantity" value="@item.Quantity" readonly>
+                                    <button type="button" onclick="updateCartQty(this,1)">+</button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="col-2 text-end">
+                            <div class="fw-bold">
+                                @((item.Quantity * item.SalePrice).ToString("N0")) ₫
+                            </div>
+                            <a href="/Cart/Remove/@item.ProductID" class="small text-decoration-none">
+                                Xóa
+                            </a>
+                        </div>
+
+                    </div>
+                }
+
+                <div class="d-flex justify-content-between mt-3">
+                    <a href="/" class="btn btn-outline-dark">← Quay lại</a>
+                    <a href="/Cart/Clear" onclick="return confirm('Xóa hết?')" class="btn btn-outline-dark">
+                        Xóa tất cả
+                    </a>
+                </div>
+            }
+
+        </div>
+
+        <div class="col-lg-4">
+            <div class="border p-3">
+
+                <h5 class="fw-bold mb-3">Tóm tắt</h5>
+
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Tổng:</span>
+                    <span>@totalAmount.ToString("N0") ₫</span>
+                </div>
+
+                <div class="d-flex justify-content-between mb-3">
+                    <span>Ship:</span>
+                    <span>0 ₫</span>
+                </div>
+
+                <div class="border-top pt-2 mb-3 fw-bold d-flex justify-content-between">
+                    <span>Thanh toán:</span>
+                    <span>@totalAmount.ToString("N0") ₫</span>
+                </div>
+
+                @if (Model != null && Model.Any())
+                {
+                    <a asp-controller="Order" asp-action="Checkout"
+                       class="btn btn-dark w-100">
+                        Thanh toán
+                    </a>
+                }
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<style>
+    body {
+        background: #fff;
+        color: #000;
+    }
+
+    .cart-row {
+        min-height: 100px;
+    }
+
+    .qty-box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #000;
+        width: 100px;
+        height: 35px;
+    }
+
+        .qty-box button {
+            width: 30px;
+            height: 100%;
+            border: none;
+            background: #000;
+            color: #fff;
+        }
+
+        .qty-box input {
+            width: 40px;
+            border: none;
+            text-align: center;
+            font-weight: bold;
+        }
+
+    .btn, .page-link {
+        border-radius: 0 !important;
+    }
+</style>
+
+<script>
+    function updateCartQty(btnElement, change) {
+        var input = btnElement.parentElement.querySelector('input[name="Quantity"]');
+        var currentValue = parseInt(input.value);
+        var newValue = currentValue + change;
+
+        if (newValue >= 1) {
+            input.value = newValue;
+            btnElement.closest('form').submit();
+        } else if (newValue === 0) {
+            if(confirm("Xóa sản phẩm?")) {
+                input.value = 0;
+                btnElement.closest('form').submit();
+            }
+        }
+    }
+</script>

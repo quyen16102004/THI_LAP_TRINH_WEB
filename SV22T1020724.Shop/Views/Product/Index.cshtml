@@ -1,0 +1,178 @@
+﻿@model SV22T1020724.Models.Catalog.ProductSearchInput
+
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="container py-4">
+
+    <!-- 🔥 DANH MỤC -->
+    <section class="mb-4">
+        <div class="d-flex flex-wrap gap-2">
+            @if (ViewBag.Categories != null)
+            {
+                foreach (var item in ViewBag.Categories)
+                {
+                    <a href="@Url.Action("Index", "Product", new { categoryId = item.CategoryID })"
+                       class="btn btn-outline-primary btn-sm rounded-pill px-4">
+                        @item.CategoryName
+                    </a>
+                }
+            }
+        </div>
+    </section>
+
+    <!-- 🔥 SEARCH -->
+    <section class="mb-5">
+        <form id="formSearch"
+              method="get"
+              action="@Url.Action("Index","Product")"
+              class="bg-white p-4 rounded shadow">
+
+            <input type="hidden" name="PageSize" value="@Model.PageSize" />
+
+            <div class="input-group mb-3">
+                <input type="text"
+                       class="form-control"
+                       name="SearchValue"
+                       value="@Model.SearchValue"
+                       placeholder="Nhập tên sản phẩm...">
+
+                <button class="btn btn-warning fw-bold">
+                    TÌM KIẾM
+                </button>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <input type="number"
+                           class="form-control"
+                           name="MinPrice"
+                           value="@(Model.MinPrice > 0 ? Model.MinPrice : "")"
+                           placeholder="Giá từ">
+                </div>
+
+                <div class="col-md-4">
+                    <input type="number"
+                           class="form-control"
+                           name="MaxPrice"
+                           value="@(Model.MaxPrice > 0 ? Model.MaxPrice : "")"
+                           placeholder="Giá đến">
+                </div>
+
+                <div class="col-md-4">
+                    <select class="form-select" name="CategoryID">
+                        <option value="0">-- Tất cả --</option>
+                        @if (ViewBag.Categories != null)
+                        {
+                            foreach (var c in ViewBag.Categories)
+                            {
+                                <option value="@c.CategoryID"
+                                        selected="@(c.CategoryID == Model.CategoryID)">
+                                    @c.CategoryName
+                                </option>
+                            }
+                        }
+                    </select>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <hr />
+
+    <!-- 🔥 LIST PRODUCT -->
+    <div class="row g-4">
+        @if (ViewBag.Products != null && ((IEnumerable<SV22T1020724.Models.Catalog.Product>)ViewBag.Products).Any())
+        {
+            foreach (var p in (IEnumerable<SV22T1020724.Models.Catalog.Product>)ViewBag.Products)
+            {
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 shadow-sm product-card">
+                        <a href="@Url.Action("Details", "Product", new { id = p.ProductID })">
+                            <img src="~/images/products/@(string.IsNullOrWhiteSpace(p.Photo) ? "nophoto.png" : p.Photo)"
+                                 class="card-img-top p-3"
+                                 style="height:200px; object-fit:contain;">
+                        </a>
+
+                        <div class="card-body text-center d-flex flex-column">
+                            <h6 class="fw-bold text-truncate">@p.ProductName</h6>
+                            <p class="text-danger fw-bold mt-auto">@p.Price.ToString("N0") ₫</p>
+
+                            <a href="@Url.Action("Details", "Product", new { id = p.ProductID })"
+                               class="btn btn-sm btn-outline-dark">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="text-center text-muted">Không có sản phẩm 😢</p>
+        }
+    </div>
+
+    <!-- 🔥 PAGINATION -->
+    <nav class="mt-5 d-flex justify-content-center">
+        <ul class="pagination">
+
+            @{
+                int rowCount = ViewBag.RowCount ?? 0;
+                int pageSize = ViewBag.PageSize ?? 10;
+                int currentPage = ViewBag.Page ?? 1;
+                int totalPages = (int)Math.Ceiling((double)rowCount / pageSize);
+            }
+
+            @for (int i = 1; i <= totalPages; i++)
+            {
+                var routeValues = new Dictionary<string, object>();
+
+                routeValues["page"] = i;
+
+                if (Model.CategoryID > 0)
+                    routeValues["categoryId"] = Model.CategoryID;
+
+                if (!string.IsNullOrEmpty(Model.SearchValue))
+                    routeValues["searchValue"] = Model.SearchValue;
+
+                if (Model.MinPrice > 0)
+                    routeValues["minPrice"] = Model.MinPrice;
+
+                if (Model.MaxPrice > 0)
+                    routeValues["maxPrice"] = Model.MaxPrice;
+
+                <li class="page-item @(i == currentPage ? "active" : "")">
+                    <a class="page-link"
+                       href="@Url.Action("Index", routeValues)">
+                        @i
+                    </a>
+                </li>
+            }
+        </ul>
+    </nav>
+</div>
+
+<!-- 🔥 JS DỌN RÁC -->
+<script>
+    document.getElementById("formSearch").addEventListener("submit", function () {
+
+        // xoá input rỗng
+        this.querySelectorAll("input").forEach(e => {
+            if (!e.value) e.remove();
+        });
+
+    });
+</script>
+
+<style>
+    .product-card {
+        transition: 0.2s;
+    }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+</style>

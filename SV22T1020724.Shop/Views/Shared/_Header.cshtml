@@ -1,0 +1,107 @@
+﻿@using SV22T1020724.Admin.AppCodes
+@{
+    var userData = User.GetUserData();
+}
+<header class="bg-black py-3 shadow-sm border-bottom border-dark" style="z-index: 1040;">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-3 col-md-4 col-6 text-start">
+                <a href="/" class="text-decoration-none d-flex align-items-center">
+                    <i class="bi bi-box-seam-fill fs-2 text-white me-2"></i>
+                    <h1 class="h4 fw-bold m-0 text-white text-uppercase" style="letter-spacing: 2px;">QUYEN SHOP</h1>
+                </a>
+            </div>
+            <div class="col-lg-4 col-md-8 col-6">
+                <div class="d-flex align-items-center justify-content-end gap-3">
+
+                    <div class="d-flex align-items-center">
+                        @if (User.Identity != null && User.Identity.IsAuthenticated)
+                        {
+                            <div class="dropdown">
+                                <a href="#" class="text-white text-decoration-none fw-bold dropdown-toggle d-flex align-items-center gap-1 btn btn-outline-light border-0 rounded-0 px-2" id="userDropdown" data-bs-toggle="dropdown">
+                                    <i class="bi bi-person-circle fs-5"></i>
+                                    <span class="d-none d-xl-inline ms-1 text-uppercase small">@userData?.DisplayName</span>
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end shadow border border-dark rounded-0 mt-2" aria-labelledby="userDropdown">
+                                    <li><a class="dropdown-item py-2 fw-semibold custom-dropdown-item" href="/User/Profile"><i class="bi bi-person-lines-fill me-2"></i>Hồ sơ</a></li>
+                                    <li><a class="dropdown-item py-2 fw-semibold custom-dropdown-item" href="/User/ChangePassword"><i class="bi bi-key-fill me-2"></i>Đổi mật khẩu</a></li>
+                                    <li><hr class="dropdown-divider border-dark"></li>
+                                    <li><a class="dropdown-item py-2 text-dark fw-bold text-uppercase small custom-dropdown-item" href="/User/Logout"><i class="bi bi-box-arrow-right me-2"></i>Đăng xuất</a></li>
+                                </ul>
+                            </div>
+                        }
+                        else
+                        {
+                            <a href="/User/Login" class="text-white text-decoration-none opacity-75 custom-hover-white text-uppercase small fw-bold px-2">Đăng nhập</a>
+                        }
+                    </div>
+                    <div class="vr text-white opacity-25" style="width: 1px; height: 20px;"></div>
+                    <a href="/Cart" class="text-white text-decoration-none d-flex align-items-center custom-hover-white position-relative">
+                        <i class="bi bi-cart3 fs-4"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-0 bg-danger border border-danger shadow-sm" style="font-size: 0.6rem; padding: 0.2em 0.4em;">
+                            3
+                        </span>
+                        <div class="ms-2 d-none d-md-block text-start">
+                            <div class="small fw-bold text-uppercase" style="font-size: 0.75rem;">Giỏ hàng</div>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<style>
+        .form-control::placeholder {
+                color: #6c757d;
+                font-size: 0.75rem;
+                letter-spacing: 1px;
+
+    }
+        .custom-nav-link {
+                transition: all 0.2s ease;
+                position: relative;
+
+    }
+            .custom-nav-link:hover {
+                    color: #dc3545 !important;
+
+    }
+            .custom-nav-link::after {
+                    content: '';
+                    position: absolute;
+                    width: 0;
+                    height: 2px;
+                    bottom: 5px;
+                    left: 50%;
+                    background-color: #000;
+                    transition: all 0.3s ease;
+                    transform: translateX(-50%);
+
+    }
+            .custom-nav-link:hover::after {
+                    width: 40%;
+
+    }
+        .active-link {
+                border-bottom: 2px solid #000;
+
+    }
+        .custom-hover-white {
+                transition: opacity 0.2s ease;
+
+    }
+            .custom-hover-white:hover {
+                    opacity: 1 !important;
+
+    }
+        .custom-dropdown-item:hover {
+                background-color: #000;
+                color: #fff !important;
+
+    }
+        .nav.overflow-auto::-webkit-scrollbar {
+                display: none;
+    }
+</style>

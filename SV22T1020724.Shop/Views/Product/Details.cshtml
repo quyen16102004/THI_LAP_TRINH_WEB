@@ -1,0 +1,226 @@
+﻿@model Product
+@{
+    ViewData["Title"] = Model.ProductName;
+}
+
+<div class="container py-5 mb-5">
+    <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item"><a href="/" class="text-decoration-none text-muted small text-uppercase"><i class="bi bi-house-door"></i> Trang chủ</a></li>
+            <li class="breadcrumb-item"><a href="/Product/Category/@Model.CategoryID" class="text-decoration-none text-muted small text-uppercase">@ViewBag.Category</a></li>
+            <li class="breadcrumb-item active fw-bold small text-uppercase text-dark" aria-current="page">@Model.ProductName</li>
+        </ol>
+    </nav>
+
+    <div class="row gx-lg-5 mb-5">
+        <div class="col-md-6 mb-4 mb-md-0">
+            <div class="border border-dark mb-3 bg-white p-2">
+                <img id="mainProductImage" src="~/images/products/@Model.Photo" class="img-fluid w-100" alt="@Model.ProductName" style="height: 500px; object-fit: contain;">
+            </div>
+
+            <div class="row row-cols-4 g-2" id="galleryThumbnails">
+                <div class="col">
+                    <img src="~/images/products/@Model.Photo" class="img-fluid border border-dark p-1 product-gallery-thumb active" onclick="changeMainImage(this)" alt="Ảnh chính" style="cursor: pointer; height: 100px; width: 100%; object-fit: cover;">
+                </div>
+                @if (ViewBag.Photos != null)
+                {
+                    foreach (ProductPhoto photo in ViewBag.Photos)
+                    {
+                        <div class="col">
+                            <img src="~/images/products/@photo.Photo" class="img-fluid border border-light p-1 product-gallery-thumb" onclick="changeMainImage(this)" alt="Ảnh phụ" style="cursor: pointer; height: 100px; width: 100%; object-fit: cover;">
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="ps-lg-4">
+                <h1 class="h2 fw-bold mb-2 text-uppercase" style="letter-spacing: -1px;">@Model.ProductName</h1>
+
+                <div class="d-flex align-items-center mb-4">
+                    <span class="badge rounded-0 bg-black px-3 py-2 text-uppercase">
+                        @(Model.IsSelling ? "Đang bán" : "Ngừng kinh doanh")
+                    </span>
+                    <span class="text-muted ms-3 small">Mã SP: #@Model.ProductID</span>
+                </div>
+
+                <div class="mb-4 border-top border-bottom py-4">
+                    <h2 class="h1 fw-bold m-0 text-danger">@string.Format("{0:N0} ₫", Model.Price)</h2>
+                    <p class="text-muted small mt-2 mb-0 italic">* Giá đã bao gồm thuế VAT</p>
+                </div>
+
+                <div class="mb-4">
+                    <div class="row mb-2">
+                        <div class="col-4 text-muted text-uppercase small fw-bold">Nhà cung cấp:</div>
+                        <div class="col-8 fw-bold text-uppercase small">@ViewBag.Supplier</div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="col-4 text-muted text-uppercase small fw-bold">Đơn vị tính:</div>
+                        <div class="col-8">@Model.Unit</div>
+                    </div>
+                </div>
+
+                <form action="/Cart/Add" method="post" class="mb-4">
+                    <input type="hidden" name="id" value="@Model.ProductID">
+
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="fw-bold text-uppercase small">Số lượng:</div>
+                        <div class="input-group border border-dark" style="width: 140px;">
+                            <button class="btn btn-link text-dark text-decoration-none fw-bold" type="button" onclick="updateQty(-1)">-</button>
+                            <input type="text" class="form-control border-0 text-center fw-bold bg-transparent" id="qtyInput" name="Quantity" value="1" readonly>
+                            <button class="btn btn-link text-dark text-decoration-none fw-bold" type="button" onclick="updateQty(1)">+</button>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-3">
+                        <button type="submit" class="btn btn-outline-dark btn-lg rounded-0 fw-bold text-uppercase py-3 fs-6 transition-all">
+                            <i class="bi bi-cart-plus me-2"></i> Thêm vào giỏ
+                        </button>
+                        <a href="/Cart/BuyNow/@Model.ProductID" class="btn btn-dark btn-lg rounded-0 fw-bold text-uppercase py-3 fs-6 shadow-sm">
+                            Mua ngay
+                        </a>
+                    </div>
+                </form>
+
+                <div class="row g-3">
+                    <div class="col-6">
+                        <div class="p-3 border border-dark h-100">
+                            <i class="bi bi-shield-check fs-4 mb-2 d-block"></i>
+                            <div class="fw-bold small text-uppercase">Chính hãng 100%</div>
+                            <div class="small text-muted opacity-75">Bảo hành PMO Global</div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="p-3 border border-dark h-100">
+                            <i class="bi bi-arrow-repeat fs-4 mb-2 d-block"></i>
+                            <div class="fw-bold small text-uppercase">Đổi trả 7 ngày</div>
+                            <div class="small text-muted opacity-75">Hỗ trợ nhanh chóng</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5 pt-4">
+        <ul class="nav nav-tabs border-dark border-bottom" id="productTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active rounded-0 fw-bold text-uppercase px-4 border-dark border-bottom-0" id="desc-tab" data-bs-toggle="tab" data-bs-target="#desc" type="button" role="tab">Mô tả</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-0 fw-bold text-uppercase px-4 border-dark border-bottom-0" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button" role="tab">Thông số</button>
+            </li>
+        </ul>
+        <div class="tab-content border border-dark border-top-0 p-4 bg-white" id="productTabsContent">
+            <div class="tab-pane fade show active" id="desc" role="tabpanel">
+                <div class="lh-lg">@Model.ProductDescription</div>
+            </div>
+            <div class="tab-pane fade" id="specs" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-bordered border-dark m-0">
+                        <tbody>
+                            @if (ViewBag.Attributes != null)
+                            {
+                                foreach (ProductAttribute attr in ViewBag.Attributes)
+                                {
+                                    <tr>
+                                        <th class="bg-light text-uppercase small p-3" style="width: 30%;">@attr.AttributeName</th>
+                                        <td class="p-3">@attr.AttributeValue</td>
+                                    </tr>
+                                }
+                            }
+                            else
+                            {
+                                <tr><td colspan="2" class="text-center py-4">Thông số đang được cập nhật</td></tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (ViewBag.RelatedProducts != null && ViewBag.RelatedProducts.Count > 0)
+    {
+        <section class="mt-5 pt-5">
+            <div class="d-flex justify-content-between align-items-end mb-4 border-bottom border-dark pb-3">
+                <h3 class="fw-bold text-uppercase m-0">Sản phẩm tương tự</h3>
+                <a href="/Product/Category/@Model.CategoryID" class="text-dark text-decoration-none small fw-bold text-uppercase">Xem tất cả <i class="bi bi-chevron-right"></i></a>
+            </div>
+
+            <div class="row row-cols-2 row-cols-lg-4 g-4">
+                @foreach (Product item in ViewBag.RelatedProducts)
+                {
+                    <div class="col">
+                        <div class="card product-card h-100 border border-dark rounded-0">
+                            <a href="/Product/Details/@item.ProductID" class="text-decoration-none text-dark">
+                                <div class="p-2 bg-white">
+                                    <img src="~/images/products/@item.Photo" class="card-img-top" alt="@item.ProductName" style="height: 220px; object-fit: contain;">
+                                </div>
+                                <div class="card-body border-top border-dark text-center">
+                                    <h5 class="card-title h6 fw-bold text-uppercase text-truncate mb-2">@item.ProductName</h5>
+                                    <p class="text-danger fw-bold m-0 fs-5">@string.Format("{0:N0} ₫", item.Price)</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                }
+            </div>
+        </section>
+    }
+</div>
+
+<style>
+
+        .product-gallery-thumb {
+                transition: all 0.2s ease;
+                opacity: 0.6;
+
+    }
+
+            .product-gallery-thumb.active {
+                    opacity: 1;
+                    border-color: #000 !important;
+
+    }
+
+        .nav-tabs .nav-link {
+                color: #6c757d;
+                background-color: transparent;
+                border: 1px solid transparent;
+                margin-bottom: -1px;
+
+    }
+
+            .nav-tabs .nav-link.active {
+                    color: #000 !important;
+                    background-color: #fff !important;
+                    border-color: #000 #000 transparent !important;
+
+    }
+
+        .breadcrumb-item + .breadcrumb-item::before {
+                content: "/";
+                color: #000;
+
+    }
+</style>
+
+<script>
+    function changeMainImage(element) {
+        document.getElementById('mainProductImage').src = element.src;
+        document.querySelectorAll('.product-gallery-thumb').forEach(t => {
+            t.classList.remove('active', 'border-dark');
+            t.classList.add('border-light');
+        });
+        element.classList.add('active', 'border-dark');
+        element.classList.remove('border-light');
+    }
+
+    function updateQty(change) {
+        var input = document.getElementById('qtyInput');
+        var newValue = parseInt(input.value) + change;
+        if (newValue >= 1) input.value = newValue;
+    }
+</script>

@@ -1,0 +1,11 @@
+﻿@model SV22T1020724.Models.Common.ErrorViewModel
+
+<h1 class="text-danger">Lỗi</h1>
+<h2>Có lỗi xảy ra.</h2>
+
+@if (Model?.ShowRequestId ?? false)
+{
+    <p>
+        <strong>Request ID:</strong> @Model.RequestId
+    </p>
+}

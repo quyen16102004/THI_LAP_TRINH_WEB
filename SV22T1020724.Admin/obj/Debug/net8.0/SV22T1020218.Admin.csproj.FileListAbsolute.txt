@@ -1,0 +1,174 @@
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\appsettings.Development.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\appsettings.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.staticwebassets.runtime.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.staticwebassets.endpoints.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.exe
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.deps.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.runtimeconfig.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.pdb
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Azure.Core.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Azure.Identity.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.ClientModel.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.BusinessLayers.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.DataLayers.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Models.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.BusinessLayers.pdb
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.DataLayers.pdb
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Models.pdb
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.csproj.AssemblyReference.cache
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.AssemblyInfoInputs.cache
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.AssemblyInfo.cs
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.csproj.CoreCompileInputs.cache
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.RazorAssemblyInfo.cache
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.RazorAssemblyInfo.cs
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\scopedcss\bundle\SV22T1020218.Admin.styles.css
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\scopedcss\projectbundle\SV22T1020218.Admin.bundle.scp.css
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.build.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.development.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T102.7FB59CAD.Up2Date
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\refint\SV22T1020218.Admin.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.pdb
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.genruntimeconfig.cache
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\ref\SV22T1020218.Admin.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Dapper.dll
+D:\Projects Visual Studio 2022\OnClass\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\appsettings.Development.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\appsettings.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.staticwebassets.runtime.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.staticwebassets.endpoints.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.exe
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.deps.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.runtimeconfig.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Admin.pdb
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Azure.Core.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Azure.Identity.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Dapper.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.ClientModel.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.BusinessLayers.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.DataLayers.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Models.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.BusinessLayers.pdb
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.DataLayers.pdb
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\bin\Debug\net8.0\SV22T1020218.Models.pdb
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.csproj.AssemblyReference.cache
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.GeneratedMSBuildEditorConfig.editorconfig
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.AssemblyInfoInputs.cache
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.AssemblyInfo.cs
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.csproj.CoreCompileInputs.cache
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.MvcApplicationPartsAssemblyInfo.cache
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.RazorAssemblyInfo.cache
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.RazorAssemblyInfo.cs
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\scopedcss\bundle\SV22T1020218.Admin.styles.css
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\scopedcss\projectbundle\SV22T1020218.Admin.bundle.scp.css
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.build.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.development.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T102.7FB59CAD.Up2Date
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\refint\SV22T1020218.Admin.dll
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.pdb
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\SV22T1020218.Admin.genruntimeconfig.cache
+D:\Server_phan_tan\SV22T1020218\SV22T1020218\SV22T1020218.Admin\obj\Debug\net8.0\ref\SV22T1020218.Admin.dll
